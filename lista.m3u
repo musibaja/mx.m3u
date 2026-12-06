@@ -1,6 +1,7 @@
 #EXTM3U
 #EXTINF:-1,COWBOY CINEMA HD
-http://148.230.28.85:8002/play/067 
+	
+http://38.134.250.110:8000/play/a006/index.m3u8
 #EXTINF:-1,AXN
 http://190.60.40.165:1010/play/a0en/index.m3u8
 #EXTINF:-1,Universal
